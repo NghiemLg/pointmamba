@@ -1,0 +1,5 @@
+# ninja log v7
+0	13439	1756143833468772800	/PointMamba/extensions/chamfer_dist/build/temp.linux-x86_64-cpython-39/chamfer_cuda.o	bbd62540c86e99c7
+0	123728	1756143833468772800	/PointMamba/extensions/chamfer_dist/build/temp.linux-x86_64-cpython-39/chamfer.o	9597012e03aefee2
+38	13813	1756188766729731600	/PointMamba/extensions/chamfer_dist/build/temp.linux-x86_64-cpython-39/chamfer_cuda.o	c5b7857254fbbf5d
+38	121448	1756188874353973700	/PointMamba/extensions/chamfer_dist/build/temp.linux-x86_64-cpython-39/chamfer.o	83eab73ade0186cc

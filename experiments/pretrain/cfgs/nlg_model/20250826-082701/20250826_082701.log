@@ -1,0 +1,330 @@
+2025-08-26 08:27:01,914 - pretrain - INFO - Copy the Config file from cfgs/pretrain.yaml to ./experiments/pretrain/cfgs/nlg_model/20250826-082701/config.yaml
+2025-08-26 08:27:01,914 - pretrain - INFO - args.config : cfgs/pretrain.yaml
+2025-08-26 08:27:01,914 - pretrain - INFO - args.launcher : none
+2025-08-26 08:27:01,914 - pretrain - INFO - args.local_rank : 0
+2025-08-26 08:27:01,915 - pretrain - INFO - args.num_workers : 8
+2025-08-26 08:27:01,915 - pretrain - INFO - args.seed : 0
+2025-08-26 08:27:01,915 - pretrain - INFO - args.deterministic : False
+2025-08-26 08:27:01,915 - pretrain - INFO - args.sync_bn : False
+2025-08-26 08:27:01,915 - pretrain - INFO - args.exp_name : nlg_model
+2025-08-26 08:27:01,915 - pretrain - INFO - args.loss : cd1
+2025-08-26 08:27:01,915 - pretrain - INFO - args.start_ckpts : None
+2025-08-26 08:27:01,915 - pretrain - INFO - args.ckpts : None
+2025-08-26 08:27:01,915 - pretrain - INFO - args.val_freq : 1
+2025-08-26 08:27:01,915 - pretrain - INFO - args.vote : False
+2025-08-26 08:27:01,915 - pretrain - INFO - args.resume : False
+2025-08-26 08:27:01,915 - pretrain - INFO - args.test : False
+2025-08-26 08:27:01,915 - pretrain - INFO - args.finetune_model : False
+2025-08-26 08:27:01,915 - pretrain - INFO - args.scratch_model : False
+2025-08-26 08:27:01,915 - pretrain - INFO - args.mode : None
+2025-08-26 08:27:01,915 - pretrain - INFO - args.way : -1
+2025-08-26 08:27:01,915 - pretrain - INFO - args.shot : -1
+2025-08-26 08:27:01,915 - pretrain - INFO - args.fold : -1
+2025-08-26 08:27:01,915 - pretrain - INFO - args.experiment_path : ./experiments/pretrain/cfgs/nlg_model/20250826-082701
+2025-08-26 08:27:01,915 - pretrain - INFO - args.tfboard_path : ./experiments/pretrain/cfgs/TFBoard/nlg_model/20250826-082701
+2025-08-26 08:27:01,915 - pretrain - INFO - args.log_name : pretrain
+2025-08-26 08:27:01,915 - pretrain - INFO - args.use_gpu : True
+2025-08-26 08:27:01,915 - pretrain - INFO - args.distributed : False
+2025-08-26 08:27:01,915 - pretrain - INFO - config.optimizer = edict()
+2025-08-26 08:27:01,915 - pretrain - INFO - config.optimizer.type : AdamW
+2025-08-26 08:27:01,915 - pretrain - INFO - config.optimizer.kwargs = edict()
+2025-08-26 08:27:01,915 - pretrain - INFO - config.optimizer.kwargs.lr : 0.001
+2025-08-26 08:27:01,915 - pretrain - INFO - config.optimizer.kwargs.weight_decay : 0.05
+2025-08-26 08:27:01,915 - pretrain - INFO - config.scheduler = edict()
+2025-08-26 08:27:01,915 - pretrain - INFO - config.scheduler.type : CosLR
+2025-08-26 08:27:01,915 - pretrain - INFO - config.scheduler.kwargs = edict()
+2025-08-26 08:27:01,915 - pretrain - INFO - config.scheduler.kwargs.epochs : 300
+2025-08-26 08:27:01,915 - pretrain - INFO - config.scheduler.kwargs.initial_epochs : 10
+2025-08-26 08:27:01,915 - pretrain - INFO - config.dataset = edict()
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.train = edict()
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.train._base_ = edict()
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.train._base_.NAME : ScanObjectNN
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.train._base_.ROOT : /PointMamba/data/ScanObjectNN/main_split
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.train._base_.N_POINTS : 2048
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.train.others = edict()
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.train.others.subset : train
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.train.others.npoints : 2048
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.train.others.bs : 64
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.val = edict()
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.val._base_ = edict()
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.val._base_.NAME : ScanObjectNN
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.val._base_.ROOT : /PointMamba/data/ScanObjectNN/main_split
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.val._base_.N_POINTS : 2048
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.val.others = edict()
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.val.others.subset : test
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.val.others.npoints : 2048
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.val.others.bs : 64
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.test = edict()
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.test._base_ = edict()
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.test._base_.NAME : ScanObjectNN
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.test._base_.ROOT : /PointMamba/data/ScanObjectNN/main_split
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.test._base_.N_POINTS : 2048
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.test.others = edict()
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.test.others.subset : test
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.test.others.npoints : 2048
+2025-08-26 08:27:01,916 - pretrain - INFO - config.dataset.test.others.bs : 64
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model = edict()
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.NAME : Point_MAE_Mamba_serializationV2
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.group_size : 32
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.num_group : 64
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.loss : cdl2
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.mamba_config = edict()
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.mamba_config.mask_ratio : 0.6
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.mamba_config.mask_type : rand
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.mamba_config.trans_dim : 384
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.mamba_config.encoder_dims : 384
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.mamba_config.depth : 12
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.mamba_config.drop_path_rate : 0.1
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.mamba_config.decoder_depth : 4
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.rms_norm : False
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.drop_path : 0.1
+2025-08-26 08:27:01,916 - pretrain - INFO - config.model.drop_out : 0.0
+2025-08-26 08:27:01,916 - pretrain - INFO - config.npoints : 2048
+2025-08-26 08:27:01,916 - pretrain - INFO - config.total_bs : 64
+2025-08-26 08:27:01,916 - pretrain - INFO - config.step_per_update : 1
+2025-08-26 08:27:01,917 - pretrain - INFO - config.max_epoch : 300
+2025-08-26 08:27:01,917 - pretrain - INFO - Distributed training: False
+2025-08-26 08:27:01,917 - pretrain - INFO - Set random seed to 0, deterministic: False
+2025-08-26 08:27:02,503 - pretrain - INFO - Model: Point_MAE_Mamba_serializationV2(
+  (MAE_encoder): MaskMamba(
+    (encoder): Encoder(
+      (first_conv): Sequential(
+        (0): Conv1d(3, 128, kernel_size=(1,), stride=(1,))
+        (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (2): ReLU(inplace=True)
+        (3): Conv1d(128, 256, kernel_size=(1,), stride=(1,))
+      )
+      (second_conv): Sequential(
+        (0): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+        (1): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (2): ReLU(inplace=True)
+        (3): Conv1d(512, 384, kernel_size=(1,), stride=(1,))
+      )
+    )
+    (pos_embed): Sequential(
+      (0): Linear(in_features=3, out_features=128, bias=True)
+      (1): GELU(approximate='none')
+      (2): Linear(in_features=128, out_features=384, bias=True)
+    )
+    (blocks): MixerModel(
+      (layers): ModuleList(
+        (0): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): Identity()
+        )
+        (1): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+        (2): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+        (3): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+        (4): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+        (5): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+        (6): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+        (7): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+        (8): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+        (9): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+        (10): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+        (11): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+      )
+      (norm_f): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+      (drop_out): Identity()
+    )
+  )
+  (decoder_pos_embed): Sequential(
+    (0): Linear(in_features=3, out_features=128, bias=True)
+    (1): GELU(approximate='none')
+    (2): Linear(in_features=128, out_features=384, bias=True)
+  )
+  (MAE_decoder): MambaDecoder(
+    (blocks): MixerModel(
+      (layers): ModuleList(
+        (0): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): Identity()
+        )
+        (1): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+        (2): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+        (3): Block(
+          (mixer): Mamba(
+            (in_proj): Linear(in_features=384, out_features=1536, bias=False)
+            (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+            (act): SiLU()
+            (x_proj): Linear(in_features=768, out_features=56, bias=False)
+            (dt_proj): Linear(in_features=24, out_features=768, bias=True)
+            (out_proj): Linear(in_features=768, out_features=384, bias=False)
+          )
+          (norm): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+          (drop_path): DropPath()
+        )
+      )
+      (norm_f): LayerNorm((384,), eps=1e-05, elementwise_affine=True)
+      (drop_out): Identity()
+    )
+    (head): Identity()
+  )
+  (group_divider): Group(
+    (knn): KNN()
+  )
+  (increase_dim): Sequential(
+    (0): Conv1d(384, 96, kernel_size=(1,), stride=(1,))
+  )
+  (loss_func): ChamferDistanceL2()
+)
+2025-08-26 08:27:03,547 - pretrain - INFO - Using Data parallel ...
